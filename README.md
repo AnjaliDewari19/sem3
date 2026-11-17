@@ -1,7 +1,7 @@
 # Semester 3 - Academic Record
 
 **Student  :** Anjali Dewari <br>
-**Roll No. :** 2503215400025
+**Roll No. :** 2500321540025
 ---
 
 ## 📚 Overview
@@ -44,3 +44,8 @@ This repository contains all academic materials, coursework, assignments, projec
    - Create a basic HTTP server using http.createServer()
    - Respond with “Hello World” and return headers + status code    
    - Folder: `experiments/exp3`
+
+---
+4. **Experiment 4: HTTP Requests**
+   - Create routes that handle GET, POST, PUT, DELETE in Node.js 
+   - Folder: `experiments/exp4`
