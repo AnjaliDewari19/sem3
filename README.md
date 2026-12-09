@@ -46,6 +46,6 @@ This repository contains all academic materials, coursework, assignments, projec
    - Folder: `experiments/exp3`
 
 ---
-4. **Experiment 4: HTTP Requests**
+4. **Experiment 5: HTTP Requests**
    - Create routes that handle GET, POST, PUT, DELETE in Node.js 
    - Folder: `experiments/exp4`
