@@ -60,3 +60,20 @@ This repository contains all academic materials, coursework, assignments, projec
 6. **Experiment 4: GraphQL API**
    - Build a basic API using Express and `express-graphql`
    - Folder: `Experiment/exp4/`
+  
+---
+7. **Experiment 8: MongoDB CRUD Operations**
+   - Insert 5 student records into the `studentDB.students` collection
+   - Find all students older than 20
+   - Update a student's age using the `$set` operator
+   - Delete one student from the collection
+   - Folder: `Experiment/exp8/`
+
+---
+8. **Experiment 9: REST API using Express and MongoDB**
+   - Create a REST API using Express and MongoDB
+   - `POST /students` – Add a new student
+   - `GET /students` – Retrieve all students
+   - `PUT /students/:id` – Update a student by ID
+   - `DELETE /students/:id` – Delete a student
+   - Folder: `Experiment/exp9/`
