@@ -55,3 +55,8 @@ This repository contains all academic materials, coursework, assignments, projec
    - Create an Express server to serve multiple HTML pages
    - Define routes for Home, About, and Contact pages using app.get()
    - Folder: `experiments/exp6`
+
+---
+6. **Experiment 4: GraphQL API**
+   - Build a basic API using Express and `express-graphql`
+   - Folder: `Experiment/exp4/`
