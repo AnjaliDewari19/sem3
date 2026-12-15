@@ -2,6 +2,7 @@
 
 **Student  :** Anjali Dewari <br>
 **Roll No. :** 2500321540025
+
 ---
 
 ### 📚 Overview
@@ -9,8 +10,6 @@
 This repository contains all academic materials, coursework, assignments, projects, and records from **Semester 3** of my studies.
 
 ---
-
-## 📋 Contents
 
 ### 📝 Assignments
 
@@ -27,6 +26,7 @@ This repository contains all academic materials, coursework, assignments, projec
    - Folder: `assignments/assignment_2/`
   
 ---
+
 ### 🔬 Experiments
 
 1. **Experiment 1: Custom EventEmitter**
@@ -46,23 +46,29 @@ This repository contains all academic materials, coursework, assignments, projec
    - Folder: `experiments/exp3`
 
 ---
-4. **Experiment 5: HTTP Requests**
+4. **Experiment 4: GraphQL API**
+   - Build a basic API using Express and `express-graphql`
+   - Folder: `Experiment/exp4/`
+  
+---
+5. **Experiment 5: HTTP Requests**
    - Create routes that handle GET, POST, PUT, DELETE in Node.js 
    - Folder: `experiments/exp5`
 
 ---
-5. **Experiment 6: Express Routing**
+6. **Experiment 6: Express Routing**
    - Create an Express server to serve multiple HTML pages
    - Define routes for Home, About, and Contact pages using app.get()
    - Folder: `experiments/exp6`
 
 ---
-6. **Experiment 4: GraphQL API**
-   - Build a basic API using Express and `express-graphql`
-   - Folder: `Experiment/exp4/`
+7. **Experiment 7: MongoDB**
+   - Create an Express server to manage student records in MongoDB
+   - Define routes to create, retrieve, update, and delete student data using Mongoose
+   - Folder: `Experiment/exp7/`
   
 ---
-7. **Experiment 8: MongoDB CRUD Operations**
+8. **Experiment 8: MongoDB CRUD Operations**
    - Insert 5 student records into the `studentDB.students` collection
    - Find all students older than 20
    - Update a student's age using the `$set` operator
@@ -70,7 +76,7 @@ This repository contains all academic materials, coursework, assignments, projec
    - Folder: `Experiment/exp8/`
 
 ---
-8. **Experiment 9: REST API using Express and MongoDB**
+9. **Experiment 9: REST API using Express and MongoDB**
    - Create a REST API using Express and MongoDB
    - `POST /students` – Add a new student
    - `GET /students` – Retrieve all students
